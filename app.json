@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Tercih Pusulam",
+    "slug": "tercih_pusulam",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.b231210031.universiterehberi",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1e66f5"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "6edb30a4-bba9-480a-b27e-f71e3378a44f"
+      }
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
