@@ -165,6 +165,6 @@ eas build -p android --profile preview
 
 <div align="center">
 
-Hazırlayan: **B231210031** &nbsp;·&nbsp; Made with ❤️ and React Native
+Hazırlayan: **Zehra Burcu** &nbsp;·&nbsp; Made with ❤️ and React Native
 
 </div>
