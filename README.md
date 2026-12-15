@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/icon.png" width="120" alt="Tercih Pusulam simgesi" />
+<img src="assets/icon_readme.png" width="120" alt="Tercih Pusulam simgesi" />
 
 # 🎓 Tercih Pusulam
 
