@@ -14,7 +14,7 @@
 
 **BSM447 Mobil Uygulama Geliştirme · Dönem Ödevi · 2026–2027 Güz**
 
-[⬇️ **APK'yı indir**](APK_BAGLANTISI_BURAYA) &nbsp;•&nbsp; [🎬 **Ekran kaydını izle**](EKRAN_KAYDI_BAGLANTISI_BURAYA)
+[⬇️ **APK'yı indir**](https://github.com/ZehraBurcu/bsm447-odev-b231210031/releases/tag/v1.0.0) &nbsp;•&nbsp; [🎬 **Ekran kaydını izle**](https://drive.google.com/file/d/1JIMF9qBeobQ0f3AkWLiH1-it4zEUmWIk/view?usp=sharing)
 
 </div>
 
@@ -38,7 +38,7 @@
 
 | 🏫 Liste | 🔍 Detay | ⭐ Tercih listem |
 |:---:|:---:|:---:|
-| <img src="./assets/EG_1.jpeg" width="240" alt="Liste ekranı" /> | <img src="./assets/EG_2.jpeg" width="240" alt="Detay ekranı" /> | <img src="./assets/EG_3.jpeg.png" width="240" alt="Tercih listem ekranı" /> |
+| <img src="./assets/EG_1.jpeg" width="240" alt="Liste ekranı" /> | <img src="./assets/EG_2.jpeg" width="240" alt="Detay ekranı" /> | <img src="./assets/EG_3.jpeg" width="240" alt="Tercih listem ekranı" /> |
 
 </div>
 
